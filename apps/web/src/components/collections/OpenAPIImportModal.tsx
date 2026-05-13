@@ -123,7 +123,7 @@ export function OpenAPIImportModal({ isOpen, onClose, onImport }: OpenAPIImportM
             <div>
               <h2 className="text-xl font-bold text-text-primary">Import from OpenAPI</h2>
               <p className="text-xs text-text-muted mt-1">
-                Supports OpenAPI 3.x and Swagger 2.0 (JSON only)
+                Supports OpenAPI 3.x and Swagger 2.0 — JSON or YAML
               </p>
             </div>
             <button
@@ -186,13 +186,13 @@ export function OpenAPIImportModal({ isOpen, onClose, onImport }: OpenAPIImportM
             {mode === 'paste' && (
               <div>
                 <label className="block text-sm font-medium text-text-primary mb-2">
-                  Paste your OpenAPI/Swagger JSON
+                  Paste your OpenAPI/Swagger spec (JSON or YAML)
                 </label>
                 <textarea
                   autoFocus
                   value={rawInput}
                   onChange={(e) => setRawInput(e.target.value)}
-                  placeholder='{ "openapi": "3.0.0", "paths": { ... } }'
+                  placeholder={'{ "openapi": "3.0.0", ... }\n— or —\nopenapi: 3.0.0\ninfo:\n  title: ...'}
                   className="w-full h-48 bg-bg-primary border border-bg-tertiary rounded px-3 py-2 text-xs font-mono text-text-primary focus:outline-none focus:border-accent resize-none"
                 />
               </div>
