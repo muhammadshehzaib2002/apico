@@ -79,7 +79,7 @@ The official script includes the `docker compose` v2 plugin.
 ```bash
 sudo mkdir -p /opt && sudo chown $USER:$USER /opt
 cd /opt
-git clone https://github.com/muhammadshehzaib/apico.git
+git clone https://github.com/muhammadshehzaib2002/apico.git
 cd apico
 
 cp .env.docker .env

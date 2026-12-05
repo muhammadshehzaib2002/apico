@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://apicomain.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit-2ea44f?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"></a>
-  <a href="https://github.com/muhammadshehzaib/apico"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/muhammadshehzaib2002/apico"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="center">
